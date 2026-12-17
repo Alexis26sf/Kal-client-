@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="oscuro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KAL Client - Tu Minecraft. Tu experiencia.</title>
+<meta name="description" content="KAL Client, launcher de Minecraft para todas las versiones. Rendimiento, personalizacion y mods incluidos.">
+<link rel="icon" href="assets/personaje.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="fondo" aria-hidden="true"></div>
+<div class="resplandor" id="resplandor" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="logo" href="#inicio"><span class="logo-k">K</span> KAL <span>Client</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">&#9776;</button>
+  <nav class="nav-links" id="navLinks">
+    <a href="#inicio">Inicio</a>
+    <a href="#caracteristicas">Caracteristicas</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#descargas">Descargas</a>
+    <a href="#soporte">Soporte</a>
+  </nav>
+  <div class="nav-acciones">
+    <button class="tema-btn" id="temaBtn" aria-label="Cambiar tema claro u oscuro">Tema</button>
+    <a class="btn btn-mini" href="#descargas">Descargar</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-texto reveal">
+    <p class="etiqueta">BETA PUBLICA</p>
+    <h1>KAL <span>CLIENT</span></h1>
+    <p class="eslogan">Tu Minecraft. Tu experiencia.</p>
+    <p class="descripcion">Un launcher para <strong>todas las versiones</strong> de Minecraft, de la 1.8 a la 1.21.10, con Fabric, Forge y NeoForge segun la version, mods de rendimiento incluidos y login Microsoft o invitado.</p>
+    <div class="hero-botones">
+      <button class="btn btn-grande" data-descargar>Descargar KAL Client</button>
+      <a class="btn btn-secundario" href="#caracteristicas">Ver caracteristicas</a>
+    </div>
+    <p class="hero-dato">Version <span class="mono" data-version>...</span> &middot; Windows 10/11 &middot; Gratis</p>
+  </div>
+  <div class="hero-personaje reveal">
+    <img src="assets/personaje.png" alt="Personaje de KAL Client con hoodie morado">
+  </div>
+</section>
+
+<div class="marquesina" aria-hidden="true"><div class="marquesina-pista" id="marquesina"></div></div>
+
+<section class="seccion" id="caracteristicas">
+  <p class="etiqueta reveal">CARACTERISTICAS</p>
+  <h2 class="reveal">Hecho para jugar mejor</h2>
+  <div class="tarjetas">
+    <article class="tarjeta reveal"><h3>Rendimiento</h3><p>Optimizacion para PC modestas, HUD de FPS y coordenadas, y ajustes pensados para que no se trabe.</p></article>
+    <article class="tarjeta reveal"><h3>Personalizacion</h3><p>Menu de mods con Shift derecho, logo sobre tu nombre, skin y capa a tu estilo.</p></article>
+    <article class="tarjeta reveal"><h3>Seguridad</h3><p>Login oficial de Microsoft o como invitado. Tu sesion queda guardada en tu PC.</p></article>
+    <article class="tarjeta reveal"><h3>Actualizaciones</h3><p>Al abrir, el launcher busca actualizaciones, inicia y te lleva directo a jugar.</p></article>
+  </div>
+  <div class="flujo reveal">
+    <p class="etiqueta">ASI ARRANCA</p>
+    <div class="flujo-pasos">
+      <span class="flujo-paso activo">BUSCANDO ACTUALIZACIONES</span>
+      <span class="flujo-flecha">&rarr;</span>
+      <span class="flujo-paso">INICIANDO</span>
+      <span class="flujo-flecha">&rarr;</span>
+      <span class="flujo-paso">LOGIN</span>
+      <span class="flujo-flecha">&rarr;</span>
+      <span class="flujo-paso">LAUNCHER</span>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="galeria">
+  <p class="etiqueta reveal">GALERIA</p>
+  <h2 class="reveal">El launcher, tal cual</h2>
+  <div class="galeria">
+    <figure class="reveal"><img src="assets/launcher.png" alt="Pantalla principal del launcher KAL Client" data-ampliar><figcaption>Pantalla principal</figcaption></figure>
+    <figure class="reveal"><img src="assets/fondo.webp" alt="Fondo morado de KAL Client" data-ampliar><figcaption>Fondo KAL</figcaption></figure>
+    <figure class="reveal personaje"><img src="assets/personaje.png" alt="Personaje morado de KAL Client" data-ampliar><figcaption>Personaje KAL</figcaption></figure>
+  </div>
+</section>
+
+<section class="seccion" id="descargas">
+  <p class="etiqueta reveal">DESCARGAS</p>
+  <h2 class="reveal">Descarga la beta</h2>
+  <div class="descarga reveal">
+    <div>
+      <p class="descarga-version">Version actual <strong class="mono" data-version>...</strong></p>
+      <p>Compatibilidad: <span data-sistema>Windows 10/11 (64 bits)</span></p>
+      <p>Tamano del instalador: <span data-tamano>Por confirmar</span></p>
+      <p data-notas></p>
+      <button class="btn btn-grande" data-descargar>Descargar para Windows</button>
+      <p class="descarga-aviso" data-descarga-aviso></p>
+    </div>
+    <div>
+      <h3>Todas las versiones</h3>
+      <div class="versiones" id="versiones"></div>
+      <h3>Historial</h3>
+      <ul class="historial" id="historial"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="soporte">
+  <p class="etiqueta reveal">SOPORTE</p>
+  <h2 class="reveal">Necesitas ayuda</h2>
+  <div class="soporte">
+    <div class="tarjeta reveal">
+      <h3>Discord</h3>
+      <p>La comunidad y los avisos de nuevas versiones van por Discord.</p>
+      <button class="btn" id="discordBtn">Entrar al Discord</button>
+    </div>
+    <div class="tarjeta reveal">
+      <h3>Preguntas frecuentes</h3>
+      <details><summary>Necesito cuenta premium?</summary><p>No. Puedes entrar con Microsoft o como invitado.</p></details>
+      <details><summary>Que versiones soporta?</summary><p>Todas, de la 1.8 a la 1.21.10, con Fabric, Forge y NeoForge segun la version.</p></details>
+      <details><summary>Como abro el menu de mods?</summary><p>Con Shift derecho dentro del juego.</p></details>
+      <details><summary>Es gratis?</summary><p>Si, la beta es gratis.</p></details>
+    </div>
+    <form class="tarjeta reveal" id="reporteForm">
+      <h3>Reportar un error</h3>
+      <label>Version de Minecraft<input name="version" placeholder="Ej. 1.21.4" required></label>
+      <label>Loader
+        <select name="loader"><option>Fabric</option><option>Forge</option><option>NeoForge</option><option>Vanilla</option></select>
+      </label>
+      <label>Que paso<textarea name="detalle" rows="3" placeholder="Describe el error" required></textarea></label>
+      <button class="btn" type="submit">Enviar reporte</button>
+      <p class="form-aviso" id="reporteAviso"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a class="logo" href="#inicio"><span class="logo-k">K</span> KAL <span>Client</span></a>
+  <nav>
+    <a href="#inicio">Inicio</a><a href="#caracteristicas">Caracteristicas</a>
+    <a href="#galeria">Galeria</a><a href="#descargas">Descargas</a><a href="#soporte">Soporte</a>
+  </nav>
+  <div class="redes">
+    <button id="discordBtn2">Discord</button>
+    <a href="#descargas">Descargas</a>
+  </div>
+  <p>&copy; <span id="anio"></span> KAL Client. Creado por Itzzmarc7x.</p>
+  <p class="legal">KAL Client no es un producto oficial de Minecraft ni esta afiliado a Mojang o Microsoft.</p>
+</footer>
+
+<div class="visor" id="visor" hidden><button id="visorCerrar" aria-label="Cerrar">&times;</button><img id="visorImg" alt=""></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/main.js"></script>
+</body>
+</html>

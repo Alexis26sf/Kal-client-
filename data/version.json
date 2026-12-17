@@ -1,0 +1,23 @@
+{
+  "version": "0.4.0-beta",
+  "canal": "beta",
+  "fecha": "2026-12-17",
+  "sistema": "Windows 10/11 (64 bits)",
+  "tamano": "Por confirmar",
+  "downloadUrl": "",
+  "sha256": "",
+  "notas": "Beta publica de KAL Client para todas las versiones.",
+  "discordUrl": "https://discord.gg/kB2HbaPUs",
+  "historial": [
+    {
+      "version": "0.4.0-beta",
+      "fecha": "2026-12-17",
+      "notas": "Beta publica. Todas las versiones, Fabric, Forge y NeoForge segun version."
+    },
+    {
+      "version": "0.3.1",
+      "fecha": "2026-12-16",
+      "notas": "Login Microsoft e invitado, sesion guardada."
+    }
+  ]
+}
